@@ -103,3 +103,12 @@ main{width:100%;overflow-x:clip}
 /* About photo: half width on desktop only */
 @media(min-width:933px){.about .m.image>img{max-width:50%}}
 .cv .bio p+p{margin-top:14px}
+/* About language switch */
+.lang{display:none;text-align:center;font-size:15px;line-height:20px;color:#a8a8a8;padding-bottom:22px}
+.lang i{font-style:normal;font-weight:300}
+.lang button{padding:10px 12px;border:0;background:none;font:inherit;color:#8a8a8a;cursor:pointer}
+.lang button:hover{color:#1c1c1c}.lang button[aria-pressed=true]{color:#1c1c1c;font-weight:700}
+[data-show] .lang{display:block}
+[data-show=ko] main [lang=en],[data-show=en] main [lang=ko]{display:none}
+[data-show] .pair{grid-template-columns:1fr}[data-show] .pair p{max-width:none}
+@media(min-width:933px){[data-show] .cv{max-width:700px;margin:0 auto}}

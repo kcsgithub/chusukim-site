@@ -13,3 +13,10 @@ if(pics.length){
   box.addEventListener('click',e=>{if(e.target===box||e.target.matches('.x,img'))box.close()});
   d.addEventListener('keydown',e=>{if(!box.open)return;if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
 }
+const langs=[...d.querySelectorAll('.lang button')];
+if(langs.length){
+  const mark=()=>langs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===root.dataset.show));
+  langs.forEach(b=>b.onclick=()=>{root.dataset.show=root.lang=b.dataset.lang;try{localStorage.lang=b.dataset.lang}catch{}
+    const u=new URL(location);if(u.searchParams.has('lang')){u.searchParams.set('lang',b.dataset.lang);history.replaceState(null,'',u)}mark()});
+  mark();
+}
