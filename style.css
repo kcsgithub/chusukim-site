@@ -112,3 +112,4 @@ main{width:100%;overflow-x:clip}
 [data-show=ko] main [lang=en],[data-show=en] main [lang=ko]{display:none}
 [data-show] .pair{grid-template-columns:1fr}[data-show] .pair p{max-width:none}
 @media(min-width:933px){[data-show] .cv{max-width:700px;margin:0 auto}}
+.cv .item+.jobs{margin-top:44px}
