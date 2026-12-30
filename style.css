@@ -18,9 +18,6 @@ h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}img{border:0;vertical-align:top
 main{width:94%;max-width:1400px;margin:0 auto}
 main.wide{max-width:none}
 /* category page */
-.intro{max-width:700px;margin:0 auto;padding:185px 0 105px;text-align:center}
-.intro h1{font-size:35px;line-height:42px;font-weight:600;margin-bottom:20px}
-.intro p{font-size:19px;line-height:24px;color:#757575}
 .covers{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding-bottom:15px}
 .cover{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:#f7f7f7}
 .cover img{width:100%;height:100%;object-fit:cover}
@@ -28,19 +25,11 @@ main.wide{max-width:none}
 .cover:hover span,.cover:focus-visible span{opacity:1}
 /* project page */
 .head{max-width:750px;margin:0 auto;padding:40px 0 70px;text-align:center}
-.head h1{font-size:24px;line-height:30px;font-weight:700;padding-bottom:25px;text-transform:uppercase}
-.head p{font-size:18px;line-height:24px;color:#757575;padding-bottom:20px;white-space:pre-line}
 .about .head{padding:0}
 .m{word-break:break-word}
 
 .m.image,.m.video,.m.embed,.m.gallery{padding-bottom:20px}
 .m.image{text-align:center}.m.image>img{max-width:100%;height:auto;cursor:zoom-in;background:#f7f7f7}
-.rich div,.rich p{font-size:18px;line-height:24px;text-align:center;padding:10px 0}
-.rich a{text-decoration:underline}
-.rich .title{font-size:24px;line-height:30px;font-weight:700;padding:20px 0;text-transform:uppercase}
-.rich .sub-title{font-size:20px;line-height:25px;font-weight:700;padding:20px 0}
-.cap{max-width:800px;margin:0 auto}
-.cap div,.cap p,.rich .caption{font-size:15px;line-height:16px;color:#757575;text-align:center;padding:10px 0 20px}
 .grid{display:flex;margin:0 -4px;overflow:hidden}
 .grid a{display:block;min-width:0;position:relative;box-sizing:content-box;border:solid transparent;border-width:0 4px 8px;cursor:zoom-in}
 .grid a span{display:block}.grid a img{position:absolute;inset:0;width:100%;height:100%}
@@ -49,7 +38,6 @@ main.wide{max-width:none}
 .frame{position:relative;margin:0 auto}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .social{text-align:center;font-size:0}.social li{display:inline-block;padding:0 15px 23px 0}.social li:last-child{padding-right:0}
 .social svg{width:30px;height:30px;fill:#767676}.social a:hover svg{opacity:.7}
-.more{padding:40px 0}.more h2{font-size:20px;line-height:26px;font-weight:700;margin-bottom:30px;text-transform:uppercase}
 .more>div{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
 .more .cover span{font-size:14px;line-height:18px}
 .up{position:fixed;right:40px;bottom:40px;z-index:3;width:60px;height:60px;border-radius:50%;background:rgba(28,28,28,.1);display:flex;align-items:center;justify-content:center;font-size:24px;color:#777}
@@ -65,24 +53,18 @@ main.wide{max-width:none}
 .menu a{padding:9px 5%}.open .menu{visibility:visible;opacity:1}
 .menu button{position:absolute;top:24px;right:5%;border:0;background:none;font-size:34px;line-height:1;cursor:pointer}
 main{width:100%;overflow-x:clip}
-.intro{padding:155px 5% 33px}.intro h1{font-size:19px;line-height:23px;margin-bottom:14px}.intro p{font-size:14px;line-height:20px}
 .cover span{font-size:14px;line-height:18px}
-.head{padding:20px 5% 30px}.about .head{padding:0 5%}.head h1{font-size:18px;line-height:23px;padding-bottom:15px}.head p{font-size:14px;line-height:19px;padding-bottom:14px}
+.head{padding:20px 5% 30px}.about .head{padding:0 5%}
 .m.image,.m.video,.m.embed{padding-bottom:14px}
-.rich div,.rich p{font-size:14px;line-height:19px;padding:8px 0}.rich .title{font-size:18px;line-height:23px;padding:14px 0}.rich .sub-title{font-size:17px;line-height:21px;padding:14px 0}
-.cap div,.cap p,.rich .caption{font-size:14px;line-height:20px;padding:8px 0 14px}
-.more{padding:20px 0}.more h2{font-size:17px;line-height:22px;margin-bottom:18px;padding:0 5%}
 .more>div{grid-template-columns:1fr 1fr}.more .cover:nth-child(n+3){display:none}
 .up{display:none}}
 @media(max-width:540px){
 .top{padding-top:18px}.logo{font-size:22px;line-height:22px}
 .covers{grid-template-columns:1fr;gap:10px;padding-bottom:10px}
-.intro{padding-bottom:29px}.intro h1{font-size:17px;line-height:20px}
-.head{padding:18px 5% 26px}.head h1{font-size:15px;line-height:19px;padding-bottom:14px}.head p{line-height:20px}
+.head{padding:18px 5% 26px}
 .m.image,.m.video,.m.embed{padding-bottom:13px}
-.rich div,.rich p,.rich span{font-size:14px!important;line-height:20px!important}.rich div,.rich p{padding:7px 0}.cap div,.cap p{padding:7px 0 13px}
 .cols{display:block}.cols>div{border:0}
-.more h2{font-size:14px;line-height:18px}.more>div{grid-template-columns:1fr}.more .cover:nth-child(n+2){display:none}}
+.more>div{grid-template-columns:1fr}.more .cover:nth-child(n+2){display:none}}
 /* about */
 .who{text-align:center;color:#6a6a6a;font-size:15px;line-height:24px;padding:0 5% 37px}
 .who p{margin-bottom:22px}.who p:last-child{margin:0}.who .role{font-size:18px;line-height:28px;font-weight:600;color:#1c1c1c}
@@ -120,22 +102,26 @@ main{width:100%;overflow-x:clip}
 .contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 18px}
 .dl{padding:6px 16px;border:1px solid #1c1c1c;color:#1c1c1c;font-size:14px;line-height:20px;font-weight:600}
 .dl:hover,.dl:focus-visible{background:#1c1c1c;color:#fff}
-/* Project and list pages: same type as About */
-.m.text{max-width:700px;margin:0 auto;padding:36px 0 52px;word-break:keep-all;overflow-wrap:anywhere;color:#1c1c1c}
-.text p{margin-bottom:14px;font-size:17px;line-height:30px}
-.text p.meta{margin-bottom:0;font-size:15px;line-height:26px;color:#6a6a6a}
-.text .meta+p:not(.meta){margin-top:14px}.text p.gap,.text .meta+p.gap{margin-top:24px}
-.text h2{font-size:18px;line-height:28px;font-weight:700;margin-bottom:10px}.text h2+h2{margin-top:-10px}.text h2.gap{margin-top:36px}
+/* Shared type rules. Every page uses these roles, taken from About:
+   title 24 bold, section 24 bold with a line, small heading 16 bold, body 17, name 15 semibold, detail 15 gray */
+.head h1,.intro h1{font-size:24px;line-height:30px;font-weight:700;text-transform:uppercase}
+main:not(.about) .head{padding:40px 0 44px}main:not(.about) .head h1,.intro h1{margin:0;padding:0}
+main:not(.about) .head p,.intro p{margin:0;white-space:pre-line;padding:14px 0 0;font-size:15px;line-height:24px;color:#6a6a6a}main:not(.about) .head p:empty,.intro p:empty{display:none}
+.intro{max-width:700px;margin:0 auto;padding:170px 0 56px;text-align:center}
+.about .head{padding:40px 0 45px}
+.m.text,.cap{max-width:700px;margin:0 auto;word-break:keep-all;overflow-wrap:anywhere;color:#1c1c1c}
+.m.text{padding:36px 0 56px}.head+.m.text,.m.text+.m.text,.cols .m.text{padding-top:0}
+.text p{margin-bottom:16px;font-size:17px;line-height:30px}
+.text p.meta,.cap p{margin:0;font-size:15px;line-height:24px;color:#6a6a6a}
+.text .meta+p:not(.meta){margin-top:16px}.text p.gap,.text .meta+p.gap{margin-top:24px}
+.text h2{margin-bottom:12px;font-size:16px;line-height:24px;font-weight:700}.text *+h2{margin-top:36px}
 .text b{font-weight:600;color:#1c1c1c}.text hr{width:40px;margin:18px 0;border:0;border-top:1px solid #1c1c1c}
 .text>:last-child{margin-bottom:0}
 .text a{color:#1c1c1c;text-decoration:underline;text-decoration-color:#bbb;text-underline-offset:4px}.text a:hover{text-decoration-color:#1c1c1c}
-main:not(.about) .head{padding:40px 0 44px}main:not(.about) .head h1{padding-bottom:0}
-main:not(.about) .head p{padding:14px 0 0;font-size:15px;line-height:24px;color:#6a6a6a}main:not(.about) .head p:empty{display:none}
-.cap div,.cap p,.rich .caption{font-size:14px;line-height:20px;color:#6a6a6a}
-.intro{padding:170px 0 56px}.intro h1{font-size:24px;line-height:30px;font-weight:700;text-transform:uppercase;margin:0}.intro p{margin-top:14px;font-size:15px;line-height:24px;color:#6a6a6a}
-.intro p:empty{display:none}
-.more{margin-top:40px;padding-top:20px;border-top:1px solid #1c1c1c}.more h2{font-size:18px;line-height:28px;margin-bottom:20px}
-.cols .m.text,.head+.m.text{padding-top:0}
-@media(max-width:932px){.m.text{padding-left:5%;padding-right:5%}main:not(.about) .head{padding:20px 5% 34px}.intro{padding:150px 5% 36px}.more h2{padding:0 5%}}
-@media(max-width:540px){.m.text{padding:26px 5% 36px}.head+.m.text{padding-top:0}.text p{font-size:16px;line-height:28px}
-main:not(.about) .head{padding:18px 5% 30px}main:not(.about) .head h1,.intro h1{font-size:18px;line-height:26px}}
+.cap{padding:14px 0 24px;text-align:left}
+.more{margin-top:40px;padding:20px 0 40px;border-top:1px solid #1c1c1c}.more h2{margin-bottom:28px;font-size:24px;line-height:32px;font-weight:700;text-transform:none}
+@media(max-width:932px){.m.text,.cap{padding-left:5%;padding-right:5%}main:not(.about) .head{padding:20px 5% 34px}.intro{padding:150px 5% 36px}.more h2{padding:0 5%}}
+@media(max-width:540px){.m.text{padding:26px 5% 40px}.text p{font-size:16px;line-height:28px}.cap{padding-top:10px;padding-bottom:16px}
+.head h1,.intro h1{font-size:18px;line-height:26px}main:not(.about) .head{padding:18px 5% 30px}
+.more{padding:16px 0 20px}.about .head{padding:18px 5% 28px}.more h2{margin-bottom:22px;font-size:21px;line-height:28px}
+.who{font-size:15px;line-height:24px}.cv{line-height:24px}}
