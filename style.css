@@ -105,8 +105,8 @@ main{width:100%;overflow-x:clip}
 .cv h2{margin:48px 0 22px;padding-top:16px;font-size:21px;line-height:28px}.cv h3{margin:30px 0 14px}
 .cv .item p{padding-left:0}.cv .item .yr{position:static;display:block;font-size:13px;line-height:20px}
 .cv .jobs p,.cv .talk{padding-left:72px}}
-/* About photo: half width on desktop only */
-@media(min-width:933px){.about .m.image>img{max-width:50%}}
+/* About photo: fixed size except on phones */
+@media(min-width:541px){.about .m.image>img{max-width:320px}}
 /* About language switch */
 .lang{display:none;text-align:center;font-size:15px;line-height:20px;color:#a8a8a8;padding-bottom:22px}
 .lang i{font-style:normal;font-weight:300}
