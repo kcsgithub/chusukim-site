@@ -128,3 +128,9 @@ main:not(.about) .head p,.intro p{margin:0;white-space:pre-line;padding:14px 0 0
 /* Pictures after the first four sit side by side on desktop; phones keep one per line */
 @media(min-width:933px){.tiles{display:flex;gap:8px;padding-bottom:8px}.tiles>.m.image{min-width:0;padding:0}.tiles>.m.image>img{width:100%!important}.tiles .cap{max-width:none}
 .m.image:has(+.tiles){padding-bottom:8px}.tiles+.m.image,.tiles+.m.gallery{padding-top:0}}
+/* List pages: title and a gray line under each picture */
+.covers{gap:44px 15px;padding-bottom:60px}
+.item .cover img{transition:opacity .2s}.item:hover .cover img{opacity:.85}
+.item b,.item small{display:block;font-size:15px;line-height:24px;word-break:keep-all;overflow-wrap:anywhere}
+.item b{margin-top:14px;font-weight:600;white-space:pre-wrap}.item small{color:#6a6a6a}
+@media(max-width:932px){.covers{gap:36px 10px;padding-bottom:40px}.item b,.item small{padding:0 5%}.item b{margin-top:12px}}
