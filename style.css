@@ -134,7 +134,7 @@ main:not(.about) .head p,.intro p{margin:0;white-space:pre-line;padding:14px 0 0
 /* Narrow desktop windows: keep the menu and the name on one line */
 .logo{white-space:nowrap}
 @media(min-width:933px) and (max-width:1199px){.top nav{font-size:14px;flex-wrap:nowrap;white-space:nowrap}.top nav a{margin-right:13px}.logo{font-size:24px}}
-/* First page: six selected works, three in a row on desktop */
+/* First page: six small selected works, three in a row on desktop, two on phones and tablets */
 @media(min-width:933px){.home{grid-template-columns:repeat(3,1fr);gap:48px 28px;max-width:max(640px,min(900px,78vw,108vh));margin:0 auto;min-height:calc(100vh - 130px);align-content:center;padding:32px 0 64px}}
 /* About: the menu already says where you are, so the heading is for screen readers only */
 .about .head h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -143,3 +143,5 @@ main:not(.about) .head p,.intro p{margin:0;white-space:pre-line;padding:14px 0 0
 @media(max-width:540px){.top{height:76px;padding-top:0}.space{height:76px}.menu button{top:16px}
 main:not(.about) .head{padding:10px 5% 22px}main:not(.about) .head p,.intro p{padding-top:6px}
 .intro{padding:86px 5% 22px}.lang{padding-bottom:12px}.about .head,main.about .head{padding:0}}
+@media(max-width:932px){.home{grid-template-columns:1fr 1fr;gap:32px 16px;max-width:680px;margin:0 auto;padding:28px 5% 64px}.home .item b,.home .item small{padding:0}}
+@media(max-width:540px){.home{gap:26px 14px;padding-top:20px}.home .item b,.home .item small{font-size:13px;line-height:20px}.home .item b{margin-top:9px}}
