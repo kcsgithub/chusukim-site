@@ -145,3 +145,6 @@ main:not(.about) .head{padding:10px 5% 22px}main:not(.about) .head p,.intro p{pa
 .intro{padding:86px 5% 22px}.lang{padding-bottom:12px}.about .head,main.about .head{padding:0}}
 @media(max-width:932px){.home{grid-template-columns:1fr 1fr;gap:32px 16px;max-width:680px;margin:0 auto;padding:28px 5% 64px}.home .item b,.home .item small{padding:0}}
 @media(max-width:540px){.home{gap:26px 14px;padding-top:20px}.home .item b,.home .item small{font-size:13px;line-height:20px}.home .item b{margin-top:9px}}
+/* Desktop: a picture or video that fills a row is never taller than the window below the menu. --r is its width / height */
+.fit{margin-left:auto;margin-right:auto}
+@media(min-width:933px){main>.m.image>img,.fit{max-width:min(100%,calc(max(360px,100vh - 154px)*var(--r)))}main.about>.m.image>img{max-width:320px}}
