@@ -116,3 +116,7 @@ main{width:100%;overflow-x:clip}
 [data-show=ko] main [lang=en],[data-show=en] main [lang=ko]{display:none}
 [data-show] .pair{grid-template-columns:1fr}[data-show] .pair p{max-width:none}
 @media(min-width:933px){[data-show] .cv{max-width:700px;margin:0 auto}}
+/* CV download */
+.contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 18px}
+.dl{padding:6px 16px;border:1px solid #1c1c1c;color:#1c1c1c;font-size:14px;line-height:20px;font-weight:600}
+.dl:hover,.dl:focus-visible{background:#1c1c1c;color:#fff}
