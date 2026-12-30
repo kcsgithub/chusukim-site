@@ -40,8 +40,6 @@ main.wide{max-width:none}
 .social svg{width:30px;height:30px;fill:#767676}.social a:hover svg{opacity:.7}
 .more>div{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
 .more .cover span{font-size:14px;line-height:18px}
-.up{position:fixed;right:40px;bottom:40px;z-index:3;width:60px;height:60px;border-radius:50%;background:rgba(28,28,28,.1);display:flex;align-items:center;justify-content:center;font-size:24px;color:#777}
-.up:hover{background:#1c1c1c;color:#fff}
 .box{position:fixed;inset:0;z-index:9;border:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;background:rgba(255,255,255,.97)}
 .box img{position:absolute;inset:4%;width:92%;height:92%;object-fit:contain}
 .box button{position:absolute;z-index:1;border:0;background:none;font-size:34px;line-height:1;padding:16px;cursor:pointer;color:#1c1c1c}
@@ -56,8 +54,7 @@ main{width:100%;overflow-x:clip}
 .cover span{font-size:14px;line-height:18px}
 .head{padding:20px 5% 30px}.about .head{padding:0 5%}
 .m.image,.m.video,.m.embed{padding-bottom:14px}
-.more>div{grid-template-columns:1fr 1fr}.more .cover:nth-child(n+3){display:none}
-.up{display:none}}
+.more>div{grid-template-columns:1fr 1fr}.more .cover:nth-child(n+3){display:none}}
 @media(max-width:540px){
 .top{padding-top:18px}.logo{font-size:22px;line-height:22px}
 .covers{grid-template-columns:1fr;gap:10px;padding-bottom:10px}
@@ -131,11 +128,18 @@ main:not(.about) .head p,.intro p{margin:0;white-space:pre-line;padding:14px 0 0
 /* List pages: title and a gray line under each picture */
 .covers{gap:44px 15px;padding-bottom:60px}
 .item .cover img{transition:opacity .2s}.item:hover .cover img{opacity:.85}
-.item b,.item small{display:block;font-size:15px;line-height:24px;word-break:keep-all;overflow-wrap:anywhere}
-.item b{margin-top:14px;font-weight:600;white-space:pre-wrap}.item small{color:#6a6a6a}
-@media(max-width:932px){.covers{gap:36px 10px;padding-bottom:40px}.item b,.item small{padding:0 5%}.item b{margin-top:12px}}
+.covers .item b,.covers .item small{display:block;font-size:15px;line-height:24px;word-break:keep-all;overflow-wrap:anywhere}
+.covers .item b{margin-top:14px;font-weight:600;white-space:pre-wrap}.covers .item small{color:#6a6a6a}
+@media(max-width:932px){.covers{gap:36px 10px;padding-bottom:40px}.covers .item b,.covers .item small{padding:0 5%}.covers .item b{margin-top:12px}}
 /* Narrow desktop windows: keep the menu and the name on one line */
 .logo{white-space:nowrap}
 @media(min-width:933px) and (max-width:1199px){.top nav{font-size:14px;flex-wrap:nowrap;white-space:nowrap}.top nav a{margin-right:13px}.logo{font-size:24px}}
 /* First page: six selected works, three in a row on desktop */
 @media(min-width:933px){.home{grid-template-columns:repeat(3,1fr)}}
+/* About: the menu already says where you are, so the heading is for screen readers only */
+.about .head h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.about .head,main.about .head{padding:16px 0 0}
+/* Phones: less empty space above the first picture */
+@media(max-width:540px){.top{height:76px;padding-top:0}.space{height:76px}.menu button{top:16px}
+main:not(.about) .head{padding:10px 5% 22px}main:not(.about) .head p,.intro p{padding-top:6px}
+.intro{padding:86px 5% 22px}.lang{padding-bottom:12px}.about .head,main.about .head{padding:0}}
