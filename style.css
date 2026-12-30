@@ -127,7 +127,7 @@ main:not(.about) .head p,.intro p{margin:0;white-space:pre-line;padding:14px 0 0
 .m.image:has(+.tiles){padding-bottom:8px}.tiles+.m.image,.tiles+.m.gallery{padding-top:0}}
 /* List pages: title and a gray line under each picture */
 .covers{gap:44px 15px;padding-bottom:60px}
-.item .cover img{transition:opacity .2s}.item:hover .cover img{opacity:.85}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.item .cover img{transition:transform .7s cubic-bezier(.2,.6,.2,1)}.item:hover .cover img{transform:scale(1.03)}}
 .covers .item b,.covers .item small{display:block;font-size:15px;line-height:24px;word-break:keep-all;overflow-wrap:anywhere}
 .covers .item b{margin-top:14px;font-weight:600;white-space:pre-wrap}.covers .item small{color:#6a6a6a}
 @media(max-width:932px){.covers{gap:36px 10px;padding-bottom:40px}.covers .item b,.covers .item small{padding:0 5%}.covers .item b{margin-top:12px}}
@@ -148,6 +148,6 @@ main:not(.about) .head{padding:10px 5% 22px}main:not(.about) .head p,.intro p{pa
 /* Desktop: a picture or video that fills a row is never taller than the window below the menu. --r is its width / height */
 .fit{margin-left:auto;margin-right:auto}
 @media(min-width:933px){main>.m.image>img,.fit{max-width:min(100%,calc(max(360px,100vh - 154px)*var(--r)))}main.about>.m.image>img{max-width:320px}main:not(.about)>.m.image>img,.grid.fit>a{cursor:default}}
-/* Pictures full of text (data-read) open at original size on desktop */
+/* Upright pictures and ones full of text (data-read) open large and scroll on desktop */
 @media(min-width:933px){main>.m.image>img[data-read]{cursor:zoom-in!important}
 .box.read{overflow:auto;text-align:center}.box.read img{position:static;width:auto;height:auto;max-width:calc(100% - 40px);margin:20px 0;cursor:zoom-out}.box.read .x{position:fixed;top:14px;right:34px;padding:6px 12px 8px;background:#fff}html:has(.box.read[open]){overflow:hidden}}
