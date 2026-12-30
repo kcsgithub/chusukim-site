@@ -45,7 +45,7 @@ main.wide{max-width:none}
 .box{position:fixed;inset:0;z-index:9;border:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;background:rgba(255,255,255,.97)}
 .box img{position:absolute;inset:4%;width:92%;height:92%;object-fit:contain}
 .box button{position:absolute;z-index:1;border:0;background:none;font-size:34px;line-height:1;padding:16px;cursor:pointer;color:#1c1c1c}
-.box .x{top:0;right:0}.box .p{left:0;top:45%}.box .n{right:0;top:45%}
+.box .x{top:0;right:0}
 @media(max-width:932px){
 .top{padding:23px 5% 0}.top nav{display:none}.burger{display:block}
 .logo{order:-1;margin:0;width:auto;padding:0;text-align:left;font-size:32px;line-height:32px}
@@ -125,3 +125,6 @@ main:not(.about) .head p,.intro p{margin:0;white-space:pre-line;padding:14px 0 0
 .head h1,.intro h1{font-size:18px;line-height:26px}main:not(.about) .head{padding:18px 5% 30px}
 .more{padding:16px 0 20px}.about .head{padding:18px 5% 28px}.more h2{margin-bottom:22px;font-size:21px;line-height:28px}
 .who{font-size:15px;line-height:24px}.cv{line-height:24px}}
+/* Pictures after the first four sit side by side on desktop; phones keep one per line */
+@media(min-width:933px){.tiles{display:flex;gap:8px;padding-bottom:8px}.tiles>.m.image{min-width:0;padding:0}.tiles>.m.image>img{width:100%!important}.tiles .cap{max-width:none}
+.m.image:has(+.tiles){padding-bottom:8px}.tiles+.m.image,.tiles+.m.gallery{padding-top:0}}
