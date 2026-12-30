@@ -7,9 +7,10 @@ if(pics.length){
   const box=d.createElement('dialog');box.className='box';
   box.innerHTML='<button class="x" aria-label="닫기">×</button><img alt="">';d.body.append(box);
   const img=box.querySelector('img');
-  /* on desktop a picture that fills a row is already as large as the window, so only tiles open there */
+  /* on desktop a picture that fills a row is already as large as the window, so only tiles open there.
+     data-read marks a picture full of text: it opens at its original size and scrolls */
   const wide=matchMedia('(min-width:933px)'),single='main:not(.about)>.m.image>img,.grid.fit>a';
-  pics.forEach(e=>e.addEventListener('click',v=>{v.preventDefault();if(wide.matches&&e.matches(single))return;img.src=e.dataset.full;box.showModal()}));
+  pics.forEach(e=>e.addEventListener('click',v=>{v.preventDefault();const read=wide.matches&&'read' in e.dataset;if(wide.matches&&!read&&e.matches(single))return;box.classList.toggle('read',read);img.src=e.dataset.full;box.showModal();box.scrollTop=0}));
   box.addEventListener('click',()=>box.close());
   box.addEventListener('close',()=>img.removeAttribute('src'));
 }
